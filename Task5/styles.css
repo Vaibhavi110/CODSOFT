@@ -1,0 +1,214 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f4f7fb;
+  color: #1d2433;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px;
+}
+
+.app-shell {
+  width: min(1080px, 100%);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding: 24px 20px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 24px 40px rgba(22, 31, 50, 0.08);
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 2.5vw, 2.7rem);
+  letter-spacing: -0.05em;
+}
+
+.app-header p {
+  margin: 0;
+  color: #5d6a85;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 30px rgba(22, 31, 50, 0.06);
+  margin-bottom: 24px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.panel-header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.subtext {
+  margin: 4px 0 0;
+  color: #6f7d94;
+  font-size: 0.95rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+  color: #34405e;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #d7dee8;
+  border-radius: 16px;
+  padding: 14px 16px;
+  font: inherit;
+  color: #1d2433;
+  background: #f9fbfe;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #5060f9;
+  box-shadow: 0 0 0 4px rgba(80, 96, 249, 0.12);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-start;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 20px;
+  font: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-button {
+  background: #5060f9;
+  color: #ffffff;
+  box-shadow: 0 14px 30px rgba(80, 96, 249, 0.18);
+}
+
+.secondary-button {
+  background: #eef0ff;
+  color: #34405e;
+}
+
+.hidden {
+  display: none;
+}
+
+#search-input {
+  width: 100%;
+  max-width: 360px;
+  border: 1px solid #d7dee8;
+  border-radius: 16px;
+  padding: 14px 16px;
+  font: inherit;
+  background: #f9fbfe;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 16px 18px;
+  border-bottom: 1px solid #e8ecf2;
+}
+
+th {
+  color: #5d6a85;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+tbody tr:hover {
+  background: #f7f8fc;
+}
+
+td .contact-email,
+td .contact-address {
+  color: #5d6a85;
+  font-size: 0.95rem;
+}
+
+.action-button {
+  background: transparent;
+  border: 1px solid #d7dee8;
+  color: #34405e;
+  padding: 10px 14px;
+}
+
+.action-button.delete {
+  color: #d64545;
+  border-color: rgba(214, 69, 69, 0.18);
+}
+
+.empty-state {
+  margin: 24px 0 0;
+  color: #6f7d94;
+  font-size: 1rem;
+}
+
+@media (max-width: 720px) {
+  .panel-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
